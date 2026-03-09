@@ -1,0 +1,14 @@
+# Python virtual environment
+yolo_env/
+
+data/
+models/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
