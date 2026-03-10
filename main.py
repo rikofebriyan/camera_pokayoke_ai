@@ -438,7 +438,7 @@ class App(MainUI):
                         mp_drawing.DrawingSpec(color=(255, 0, 0), thickness=2),
                     )
 
-                feature = extract_features(hand.landmark)
+                feature = extract_features(hand.landmark, pose_result.pose_landmarks)
 
                 current_feature = feature
 
